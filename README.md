@@ -15,3 +15,7 @@ Clone it next to `jobradar`; its `docker compose up -d --build` builds and start
 
 Without compose: `docker build -t jobradar-web:local . && docker run --rm --network
 jobradar_default -p 127.0.0.1:3000:80 jobradar-web:local` (the backend must be up).
+
+## License
+
+Apache License 2.0. See [LICENSE](LICENSE).
