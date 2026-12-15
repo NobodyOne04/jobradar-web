@@ -16,6 +16,7 @@ async function call(path, options) {
 
 export const listJobs = (params) => call(`/api/v1/jobs?${params}`);
 export const getJob = (id) => call(`/api/v1/jobs/${encodeURIComponent(id)}`);
+export const getSyncStatus = () => call("/api/v1/sync/status");
 export const setStatus = (id, body) =>
   call(`/api/v1/applications/${encodeURIComponent(id)}`, {
     method: "PUT",

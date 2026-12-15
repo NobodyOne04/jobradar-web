@@ -99,6 +99,23 @@ main { max-width: 78rem; margin: 0 auto; padding: 1.5rem 1.25rem 3rem; }
   border: 1px solid var(--line); border-radius: var(--radius);
 }
 
+/* ---- sync status strip (jobradar ADR 0017) ---- */
+.sync { background: var(--panel); border: 1px solid var(--line); border-radius: var(--radius); margin-bottom: 0.9rem; font-size: 0.75rem; }
+.sync summary { overflow-wrap: anywhere; padding: 0.55rem 1rem; cursor: pointer; color: var(--mute); letter-spacing: 0.06em; }
+.sync summary.busy { color: var(--accent); }
+.sync summary.busy::before { content: "◌ "; }
+.sync summary.bad { color: var(--weak); }
+.sync-scroll { overflow-x: auto; }
+.sync-scroll:focus-visible { outline: 1px solid var(--accent); outline-offset: -1px; }
+.sync-table { white-space: nowrap; width: 100%; border-collapse: collapse; margin: 0 0 0.6rem; }
+.sync-table th { text-align: left; color: var(--mute); font-weight: 500; letter-spacing: 0.12em; text-transform: lowercase; padding: 0.3rem 1rem; border-bottom: 1px solid var(--line-2); }
+.sync-table td { padding: 0.3rem 1rem; border-bottom: 1px solid var(--panel-2); }
+.sync-table td.num { text-align: right; font-variant-numeric: tabular-nums; }
+.sync-table td.warn { color: var(--weak); }
+.sync-table tr.st-failed .tag, .sync-table tr.st-stale .tag { color: var(--excluded); border-color: rgba(255, 42, 109, 0.4); }
+.sync-table tr.st-partial .tag, .sync-table tr.st-empty .tag { color: var(--weak); border-color: rgba(224, 175, 104, 0.35); }
+.sync-table tr.st-running .tag, .sync-table tr.st-queued .tag { color: var(--accent); border-color: rgba(0, 229, 255, 0.45); }
+
 /* ---- filters ---- */
 .filters { padding: 1rem; display: grid; gap: 0.9rem; margin-bottom: 1.25rem; }
 .search { display: flex; gap: 0.6rem; }

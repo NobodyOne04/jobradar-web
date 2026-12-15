@@ -2,6 +2,9 @@
 
 ## Unreleased
 
+### Added
+- Sync status strip on the jobs page (jobradar ADR 0017): crawl and scoring in one line, a per-source table behind it; refreshes every 10 s while a sync or scoring is in flight
+
 ### Changed
 - Formatted job descriptions (headings, lists, links) from the board's HTML, sanitized; a CSS radar logo that keeps spinning (also with reduce motion); no grey band at the bottom of long descriptions
 - Night-blue theme in the archminimal style (cyan accent, monospace, no green); Apply buttons aligned in a right column; one chip per location (+N more); the Dev Global Jobs credit moves from the footer to its own jobs

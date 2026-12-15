@@ -12,7 +12,8 @@ No build step, no npm, no tests (ADR 0012): check changes in a browser against t
 
 ## Layout
 - `public/`: the site, served as is. `index.html` + `jobs.js` (job cards, filters in the URL and
-  applied on change, keyset "Load more"), `job.html` + `job.js` (hero with score ring, match
+  applied on change, keyset "Load more"), `sync.js` (the sync status strip, jobradar ADR 0017: `<details>` over /api/v1/sync/status, polls 10 s
+  while busy, 5 min otherwise), `job.html` + `job.js` (hero with score ring, match
   bars and skill chips, status panel and history), `api.js` (fetch wrappers, `el()` DOM builder,
   `ring()`, `ago()`, `bandTag()`, `places()` location chips, `safeHTML()`, `sourceLinks()`), `style.css`
   (one night-blue theme in the archminimal style, a CSS radar logo that always spins: cyan `#00e5ff` accent, monospace, thin lines,
